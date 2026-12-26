@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="egg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#fcd34d" />
+    </linearGradient>
+    <linearGradient id="milk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eff6ff" />
+      <stop offset="100%" stop-color="#93c5fd" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="176" fill="#ffffff" />
+  <path d="M214 148c-36 0-68 60-68 118 0 48 30 82 68 82s68-34 68-82c0-58-32-118-68-118z" fill="url(#egg)" stroke="#d97706" stroke-width="10" />
+  <path d="M318 196c-22 36-50 68-50 100 0 30 22 52 50 52s50-22 50-52c0-32-28-64-50-100z" fill="url(#milk)" stroke="#2563eb" stroke-width="10" />
+  <circle cx="195" cy="228" r="14" fill="#ffffff" opacity="0.7" />
+  <circle cx="305" cy="292" r="10" fill="#ffffff" opacity="0.75" />
+</svg>
